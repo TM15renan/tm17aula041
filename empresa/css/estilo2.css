@@ -1,0 +1,24 @@
+h2, h1{color: #2A363B;
+font-family: verdana;
+padding-left: 20px;
+padding-bottom: 5px;
+padding-top: 5px;
+border-bottom: solid red;
+border-top: solid red;
+border-radius: 8px;
+letter-spacing: 4px;}
+
+p{color: #E84A5F;
+font-family: calibri;
+padding: 10px;
+background-image:radial-gradient(orange,green, yellowgreen); 
+border-radius: 10px;
+box-shadow: 10px 5px;}
+
+body{background-color: #99B898;}
+li{font-size: 2em;}
+
+img{border-radius: 120px;}
+
+div{ margin-left:200px;
+      margin-right: 200px;}

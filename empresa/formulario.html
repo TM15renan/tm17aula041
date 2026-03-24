@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formulário</title>
+</head>
+<body>
+	<ul>
+		<li><a href="tabela de produtos.html">Tabela de produtos</a></li>
+		<li><a href="tipo.html">Lista</a></li>
+		<li><a href="index.html">home</a></li>
+		<li><a href="formulario.html">Formulário</a></li>
+	</ul>
+	<h1>Formulário</h1>
+	<form>
+		<fieldset>
+		<p><label for="nome">Nome &nbsp;</label><input type="text" name="nome" placeholder="Digite seu nome"></p>
+
+		<p><label for="email">E-mail</label><input type="email" name="email" placeholder="Digite seu e-mail" size="20"></p>
+
+		<p><label for="endereco">Endereço</label><input type="email" name="endereco" placeholder="Digite seu e-mail" size="20"></p>
+
+		<input type="submit" value="enviar">
+	</fieldset>
+	<p>Porte de animal:<br>
+		<input type="radio" name="porte_de_animal" value="porte_pequeno">Pequeno<br>
+		<input type="radio" name="porte_de_animal" value="porte_medio">Médio<br>
+		<input type="radio" name="porte_de_animal" value="porte_grande">Grande<br>
+		<input type="radio" name="porte_de_animal" value="porte_Tigre" checked>Tigre
+	</p>
+	<p>Quais cores você:
+		<select name="quais_cores">
+			<option value=""></option>
+			<option value="google">Google</option>
+			<option value="roxo">roxo</option>
+			<option value="amarelo">amarelo</option>
+		</select>
+	</p>
+	<p>Observações o bolo:<br>
+		<textarea name="observacoes" placeholder="200 caracteres" maxlength="200"></textarea>
+	</p>
+
+	</form>
+
+</body>
+</html>
